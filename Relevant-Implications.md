@@ -1,7 +1,7 @@
 # Relevant Implications
 **Usability**
 
-The definition of Usability is "usability is the degree to which a software can be used by specified consumers to achieve quantified objectives with effectiveness, efficiency, and satisfaction in a quantified context of use." The usability needs to be good to not leave the user frustrated at the difficulty of using their website. When this is completed it makes the users experience easy and better improving the chance of the coming back to your website. I have considered this by making my website efficient and easy to use. This was done by making the buttons big and clear making it easy for the user to navigate my website with ease. This was also done for the quiz I made it so that when the user answers a question they can also click on the text of the answer instead of only being able to click the tiny circle.
+The definition of Usability is "usability is the degree to which a software can be used by specified consumers to achieve quantified objectives with effectiveness, efficiency, and satisfaction in a quantified context of use." The usability needs to be good to not leave the user frustrated at the difficulty of using their website. When this is completed it makes the users experience easy and better improving the chance of the coming back to your website. I have considered this by making my website efficient and easy to use. This was done by making the buttons big and clear making it easy for the user to navigate my website with ease.
 
 **Aesthetics**
 
